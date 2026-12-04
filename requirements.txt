@@ -1,0 +1,14 @@
+# PyTorch 不写在这里:需要按 CUDA 版本单独安装(见 README 的环境一节)
+numpy
+pandas
+scipy
+statsmodels
+matplotlib
+soundfile
+librosa
+pyloudnorm
+pyarrow
+huggingface_hub
+datasets
+transformers
+jiwer
