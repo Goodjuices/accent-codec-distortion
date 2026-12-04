@@ -1,92 +1,115 @@
 # -*- coding: utf-8 -*-
 """
-阶段0 脚本2/2:统一预处理
+阶段0 脚本 01:统一预处理(所有说话人走完全相同的流程)
 
-对 metadata.csv 里的每条音频做:
-1. 重采样 (同时生成 24kHz 版本给 EnCodec 用, 16kHz 版本给 SpeechTokenizer 用)
-2. 响度归一化 (统一到 -23 LUFS, 消除两个语料库录音音量差异)
-3. 掐掉首尾静音
+相对旧版的改动(2026-12-05):
+    1. 顺序改为 先切首尾静音 -> 再做响度归一化
+       (旧版先归一化再切, 静音段会参与响度测量, 不同说话人的静音长度不同会带来偏差)
+    2. 只处理一次 16 kHz 版本, 24 kHz 版本由处理好的 16 kHz 音频直接升采样得到
+       -> 两个版本内容完全一致, 且所有说话人都只含 8 kHz 以下的频率(带宽一致)
+    3. 记录每条音频的原始响度、切静音前后时长、是否触发了防削波,
+       并按说话人汇总打印 —— 这些数字本身就能说明两个语料库的录音条件差多少
 
-这一步是消除"录音条件混淆"的关键,两组数据必须用完全相同的流程处理。
+输入: metadata/metadata.csv (00b 生成, 音频均为 16 kHz)
+输出: data/processed/16k/*.wav   给 SpeechTokenizer
+      data/processed/24k/*.wav   给 EnCodec
+      metadata/metadata_processed.csv
 
 用法:
-    pip install librosa soundfile pyloudnorm pandas
-    python 01_preprocess_audio.py --metadata metadata.csv --out_dir processed/
+    python scripts/01_preprocess_audio.py
 """
 import argparse
 import os
-import pandas as pd
+
 import librosa
-import soundfile as sf
-import pyloudnorm as pyln
 import numpy as np
+import pandas as pd
+import pyloudnorm as pyln
+import soundfile as sf
+
+SR_IN = 16000
+SR_ENCODEC = 24000
 
 
-def process_one(in_path, target_sr, target_lufs=-23.0):
+def process_one(in_path, target_lufs, top_db):
     wav, sr = librosa.load(in_path, sr=None, mono=True)
-    if sr != target_sr:
-        wav = librosa.resample(wav, orig_sr=sr, target_sr=target_sr)
+    if sr != SR_IN:
+        raise ValueError(f"{in_path} 采样率是 {sr}, 预期 {SR_IN}")
+    dur_raw = len(wav) / sr
 
-    # 响度归一化(短句子若太短，pyloudnorm的积分响度测量可能不稳定，做个保护)
-    try:
-        meter = pyln.Meter(target_sr)
-        loudness = meter.integrated_loudness(wav)
-        if np.isfinite(loudness):
-            wav = pyln.normalize.loudness(wav, loudness, target_lufs)
-    except Exception as e:
-        print(f"    [警告] 响度归一化失败,跳过: {in_path} ({e})")
+    # 1. 切首尾静音(top_db: 比整段最大能量低多少 dB 以下算静音)
+    wav, _ = librosa.effects.trim(wav, top_db=top_db)
+    dur_trim = len(wav) / sr
 
-    # 去除首尾静音
-    wav, _ = librosa.effects.trim(wav, top_db=30)
-    # 防止削波
-    peak = np.abs(wav).max()
-    if peak > 0.99:
+    # 2. 响度归一化到 target_lufs
+    meter = pyln.Meter(sr)
+    loud_before = meter.integrated_loudness(wav)
+    if np.isfinite(loud_before):
+        wav = pyln.normalize.loudness(wav, loud_before, target_lufs)
+
+    # 3. 防削波:峰值超过 0.99 就整体缩小
+    peak = float(np.abs(wav).max())
+    limited = peak > 0.99
+    if limited:
         wav = wav / peak * 0.99
-    return wav.astype(np.float32)
+
+    return wav.astype(np.float32), {
+        "dur_raw_s": round(dur_raw, 3),
+        "dur_trim_s": round(dur_trim, 3),
+        "lufs_raw": round(float(loud_before), 2) if np.isfinite(loud_before) else np.nan,
+        "peak_limited": limited,
+    }
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--metadata", required=True)
-    ap.add_argument("--out_dir", default="processed")
+    ap.add_argument("--metadata", default="metadata/metadata.csv")
+    ap.add_argument("--out_dir", default="data/processed")
+    ap.add_argument("--out_csv", default="metadata/metadata_processed.csv")
+    ap.add_argument("--target_lufs", type=float, default=-23.0)
+    ap.add_argument("--top_db", type=float, default=30.0)
     args = ap.parse_args()
 
     df = pd.read_csv(args.metadata)
-    os.makedirs(os.path.join(args.out_dir, "24k"), exist_ok=True)
-    os.makedirs(os.path.join(args.out_dir, "16k"), exist_ok=True)
+    d16 = os.path.join(args.out_dir, "16k")
+    d24 = os.path.join(args.out_dir, "24k")
+    os.makedirs(d16, exist_ok=True)
+    os.makedirs(d24, exist_ok=True)
 
-    path_24k, path_16k = [], []
-    n_fail = 0
+    stats, p16, p24 = [], [], []
     for i, row in df.iterrows():
-        in_path = row["raw_audio_path"]
-        if not os.path.exists(in_path):
-            print(f"[跳过] 找不到文件: {in_path}")
-            path_24k.append(None)
-            path_16k.append(None)
-            n_fail += 1
-            continue
+        wav16, st = process_one(row["raw_audio_path"], args.target_lufs, args.top_db)
+        wav24 = librosa.resample(wav16, orig_sr=SR_IN, target_sr=SR_ENCODEC)
 
-        out24 = os.path.join(args.out_dir, "24k", f"{row['utt_id']}.wav")
-        out16 = os.path.join(args.out_dir, "16k", f"{row['utt_id']}.wav")
+        out16 = os.path.join(d16, f"{row['utt_id']}.wav").replace("\\", "/")
+        out24 = os.path.join(d24, f"{row['utt_id']}.wav").replace("\\", "/")
+        sf.write(out16, wav16, SR_IN)
+        sf.write(out24, wav24, SR_ENCODEC)
 
-        wav24 = process_one(in_path, target_sr=24000)
-        sf.write(out24, wav24, 24000)
+        stats.append(st)
+        p16.append(out16)
+        p24.append(out24)
+        if (i + 1) % 100 == 0:
+            print(f"  已处理 {i + 1}/{len(df)}")
 
-        wav16 = process_one(in_path, target_sr=16000)
-        sf.write(out16, wav16, 16000)
+    df = pd.concat([df, pd.DataFrame(stats)], axis=1)
+    df["proc_16k_path"] = p16
+    df["proc_24k_path"] = p24
+    df.to_csv(args.out_csv, index=False, encoding="utf-8")
+    print(f"\n[完成] {len(df)} 条写入 {args.out_csv}")
 
-        path_24k.append(out24)
-        path_16k.append(out16)
-
-        if i % 20 == 0:
-            print(f"  已处理 {i+1}/{len(df)}")
-
-    df["proc_24k_path"] = path_24k
-    df["proc_16k_path"] = path_16k
-    out_csv = args.metadata.replace(".csv", "_processed.csv")
-    df.to_csv(out_csv, index=False, encoding="utf-8-sig")
-    print(f"[完成] 成功处理 {len(df)-n_fail}/{len(df)} 条, 失败 {n_fail} 条")
-    print(f"[完成] 写入 {out_csv} (新增 proc_24k_path / proc_16k_path 两列)")
+    # 按说话人汇总:录音条件差异一目了然
+    g = df.groupby(["group", "subset", "speaker"])
+    summary = g.agg(
+        dur_raw=("dur_raw_s", "mean"),
+        dur_trim=("dur_trim_s", "mean"),
+        lufs_raw=("lufs_raw", "mean"),
+        n_peak_limited=("peak_limited", "sum"),
+    )
+    summary["trimmed_pct"] = (1 - g["dur_trim_s"].sum() / g["dur_raw_s"].sum()) * 100
+    print("\n[按说话人汇总] dur=平均时长(秒)  trimmed_pct=切掉的静音占比(%)  lufs_raw=原始响度")
+    print(summary.round(2).to_string())
+    print(f"\n[检查] 原始响度无法测量的条数: {df['lufs_raw'].isna().sum()}")
 
 
 if __name__ == "__main__":
