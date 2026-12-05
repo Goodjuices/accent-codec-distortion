@@ -1,0 +1,331 @@
+utt_id,tokenizer,k,hyp
+BDL_arctic_a0052,speechtokenizer,8,It was a curious coincidence.
+BDL_arctic_a0052,speechtokenizer,4,It was a curious coincidence.
+BDL_arctic_a0052,speechtokenizer,2,It was a curious coincidence.
+BDL_arctic_a0052,speechtokenizer,1,It was a curious coincidence.
+BDL_arctic_a0052,encodec,16,It was a curious coincidence.
+BDL_arctic_a0052,encodec,32,It was a curious coincidence.
+BDL_arctic_a0052,encodec,4,It was a curious coincidence.
+BDL_arctic_a0052,encodec,8,It was a curious coincidence.
+BDL_arctic_a0052,encodec,1,It was a curious coincidence.
+BDL_arctic_a0052,orig,0,It was a curious coincidence.
+BDL_arctic_a0052,encodec,2,It was a curious coincidence.
+BDL_arctic_a0052_matched,speechtokenizer,8,It was a curious coincidence.
+BDL_arctic_a0052_matched,encodec,16,It was a curious coincidence.
+BDL_arctic_a0052_matched,encodec,32,It was a curious coincidence.
+BDL_arctic_a0052_matched,speechtokenizer,4,It was a curious coincidence.
+BDL_arctic_a0052_matched,orig,0,It was a curious coincidence.
+BDL_arctic_a0052_matched,speechtokenizer,1,It was a curious coincidence.
+BDL_arctic_a0052_matched,encodec,1,it was a serious coincidence.
+BDL_arctic_a0052_matched,encodec,4,It was a curious coincidence.
+BDL_arctic_a0052_matched,encodec,2,It was a curious coincidence.
+BDL_arctic_a0052_matched,encodec,8,It was a curious coincidence.
+BDL_arctic_a0052_matched,speechtokenizer,2,It was a curious coincidence.
+ASI_arctic_a0052,encodec,1,It has a curious coincidence.
+ASI_arctic_a0052,encodec,2,It was a curious coincidence.
+BDL_arctic_a0066,speechtokenizer,2,He saw Gene Falter for a moment.
+BDL_arctic_a0066,speechtokenizer,1,He saw Gene Falter for a moment.
+BDL_arctic_a0066,speechtokenizer,4,He saw Jane Falter for a moment.
+BDL_arctic_a0066,speechtokenizer,8,He saw Jane Falter for a moment.
+ASI_arctic_a0052,encodec,16,It was a curious coincidence.
+ASI_arctic_a0052,encodec,32,It was a curious coincidence.
+ASI_arctic_a0052,encodec,4,It was a curious coincidence.
+ASI_arctic_a0052,encodec,8,It was a curious coincidence.
+ASI_arctic_a0052,speechtokenizer,4,It was a curious coincidence.
+ASI_arctic_a0052,speechtokenizer,8,It was a curious coincidence.
+ASI_arctic_a0052,speechtokenizer,2,It was a curious coincidence.
+ASI_arctic_a0052,speechtokenizer,1,It was a curious coincidence.
+BDL_arctic_a0066,encodec,32,he saw Gene Falter for a moment.
+BDL_arctic_a0066,encodec,16,he saw Gene Falter for a moment.
+BDL_arctic_a0066,encodec,2,He saw Jane Falter for a moment.
+BDL_arctic_a0066,encodec,1,This is our dream thought of a moment.
+BDL_arctic_a0066,encodec,8,he saw Gene Falter for a moment.
+BDL_arctic_a0066,encodec,4,he saw Gene Falter for a moment.
+BDL_arctic_a0066,orig,0,He saw Gene Falter for a moment.
+ASI_arctic_a0052,orig,0,It was a curious coincidence.
+BDL_arctic_a0066_matched,orig,0,He saw Gene falter for a moment.
+BDL_arctic_a0066_matched,encodec,2,"Peace out, Gene Volta, for a moment."
+BDL_arctic_a0066_matched,encodec,32,He saw Gene Falter for a moment.
+BDL_arctic_a0066_matched,encodec,16,He saw Gene Falter for a moment.
+BDL_arctic_a0066_matched,encodec,8,He saw Gene falter for a moment.
+BDL_arctic_a0066_matched,encodec,1,He's actually in thought at the moment.
+BDL_arctic_a0066_matched,encodec,4,He saw Gene Falter for a moment.
+BDL_arctic_a0066_matched,speechtokenizer,1,He saw Gene falter for a moment.
+BDL_arctic_a0066_matched,speechtokenizer,8,He saw a gene falter for a moment.
+BDL_arctic_a0066_matched,speechtokenizer,4,He saw Gene Falter for a moment.
+BDL_arctic_a0066_matched,speechtokenizer,2,He saw Gene Falter for a moment.
+ASI_arctic_a0062,orig,0,The men stared into each other's face.
+ASI_arctic_a0062,encodec,32,The men stared into each other's face.
+ASI_arctic_a0062,encodec,16,The men stared into each other's face.
+ASI_arctic_a0062,encodec,1,and I'm stabbing each other's teeth.
+ASI_arctic_a0062,encodec,2,may stand into each other's face.
+ASI_arctic_a0062,speechtokenizer,2,the men stead into each other's face.
+ASI_arctic_a0062,speechtokenizer,1,the men's dead into each other's feasts.
+ASI_arctic_a0062,speechtokenizer,4,the men stared into each other's face.
+ASI_arctic_a0062,speechtokenizer,8,and then stared into each other's face.
+ASI_arctic_a0062,encodec,4,the men stared into each other's face.
+ASI_arctic_a0062,encodec,8,The men stared into each other's face.
+BDL_arctic_a0089,encodec,8,The night glow was treacherous to shoot by.
+BDL_arctic_a0089,encodec,4,The night glow was treacherous to sheep-eye.
+BDL_arctic_a0089,encodec,1,The micro is torturous to see.
+BDL_arctic_a0089,encodec,2,The night glow was treacherous to shoot by.
+BDL_arctic_a0089,orig,0,the night glow was treacherous to shoot by.
+BDL_arctic_a0089,speechtokenizer,8,the night glow was treacherous to shoot by.
+BDL_arctic_a0089,speechtokenizer,4,the night glow was treacherous to shoot by.
+BDL_arctic_a0089,encodec,16,The night glow was treacherous to shoot by.
+BDL_arctic_a0089,speechtokenizer,2,The night glow was treacherous to shoot by.
+BDL_arctic_a0089,speechtokenizer,1,The night glow was treacherous to shoot by.
+BDL_arctic_a0089,encodec,32,The night glow was treacherous to shoot by.
+BDL_arctic_a0062,encodec,16,the men stared into each other's face.
+BDL_arctic_a0062,encodec,32,the men stared into each other's face.
+BDL_arctic_a0062,encodec,4,The men stared into each other's face.
+BDL_arctic_a0062_matched,speechtokenizer,1,The men stared into each other's face.
+BDL_arctic_a0062_matched,speechtokenizer,2,the men stared into each other's face.
+BDL_arctic_a0062_matched,speechtokenizer,4,the men stared into each other's face.
+BDL_arctic_a0062_matched,orig,0,the men stared into each other's face.
+BDL_arctic_a0062_matched,speechtokenizer,8,the men stared into each other's face.
+BDL_arctic_a0062,speechtokenizer,2,The men stared into each other's face.
+BDL_arctic_a0062_matched,encodec,4,the men stared into each other's face.
+BDL_arctic_a0062_matched,encodec,8,The men stared into each other's face.
+BDL_arctic_a0062,speechtokenizer,4,The men stared into each other's face.
+BDL_arctic_a0062,speechtokenizer,8,the men stared into each other's face.
+BDL_arctic_a0062_matched,encodec,1,and unstay again to each other's face.
+BDL_arctic_a0062_matched,encodec,2,the men stared into each other's face.
+BDL_arctic_a0062_matched,encodec,32,The men stared into each other's face.
+BDL_arctic_a0062_matched,encodec,16,the men stared into each other's face.
+BDL_arctic_a0062,encodec,8,the men stared into each other's face.
+BDL_arctic_a0062,encodec,2,The men stared into each other's face.
+BDL_arctic_a0062,speechtokenizer,1,The men stared into each other's face.
+BDL_arctic_a0062,orig,0,the men stared into each other's face.
+BDL_arctic_a0062,encodec,1,and then staring into each other's face.
+BDL_arctic_a0131,speechtokenizer,2,Providence had delivered him through the maelstrom.
+ASI_arctic_a0131,encodec,16,Providence had delivered him through the millstone.
+ASI_arctic_a0131,encodec,32,Providence had delivered him through the millstone.
+BDL_arctic_a0131,speechtokenizer,1,Providence had delivered him through the maelstrom.
+BDL_arctic_a0131,encodec,16,Providence had delivered him through the maelstrom.
+BDL_arctic_a0131,encodec,8,Providence had delivered him through the maelstrom.
+ASI_arctic_a0131,orig,0,Providence had delivered him through the meldstorm.
+ASI_arctic_a0131,encodec,2,Providence had delivered him to the Melts Town.
+ASI_arctic_a0131,encodec,1,Toledance I've been working through the months.
+ASI_arctic_a0131,encodec,8,Providence had delivered him through the mailstorm.
+BDL_arctic_a0131,encodec,4,Providence had delivered him through the maelstrom.
+BDL_arctic_a0131,encodec,32,Providence had delivered him through the maelstrom.
+ASI_arctic_a0131,speechtokenizer,8,Providence had delivered him to the Milestone.
+BDL_arctic_a0131,orig,0,Providence had delivered him through the maelstrom.
+BDL_arctic_a0131,speechtokenizer,8,Providence had delivered him through the maelstrom.
+BDL_arctic_a0131,encodec,1,I'm not a good person.
+BDL_arctic_a0131,encodec,2,Providence had delivered into the mail stream.
+BDL_arctic_a0131,speechtokenizer,4,Providence had delivered him through the maelstrom.
+ASI_arctic_a0131,speechtokenizer,2,Providence had delivered him to the milestone.
+ASI_arctic_a0131,speechtokenizer,4,Providence had delivered him to the milestone.
+ASI_arctic_a0131,encodec,4,Providence had delivered him through the millstone.
+ASI_arctic_a0131,speechtokenizer,1,Prodence had billowered him to the mad stone.
+ASI_arctic_a0089,encodec,4,The nightgown was strenuous to short by.
+ASI_arctic_a0089,encodec,32,The nightglobe was treacherous to shoot by.
+ASI_arctic_a0089,encodec,16,The nightglove was treacherous to shoot by.
+ASI_arctic_a0089,encodec,8,The night glow was treacherous to shoot by.
+ASI_arctic_a0089,speechtokenizer,1,The night blur was continuous to show it by
+ASI_arctic_a0089,speechtokenizer,2,The nightly was torturious to show it by.
+ASI_arctic_a0089,encodec,1,The nightly wasp that year is the shoot-by.
+ASI_arctic_a0089,orig,0,The nightglobe was treacherous to shoot by.
+ASI_arctic_a0089,encodec,2,The night girl was torturous to shoot by.
+ASI_arctic_a0089,speechtokenizer,4,The night view was criteria to shoot by.
+ASI_arctic_a0089,speechtokenizer,8,The night glow was treacherous to shoot by.
+BDL_arctic_a0131_matched,orig,0,Providence had delivered him through the maelstrom.
+BDL_arctic_a0131_matched,encodec,4,Providence had delivered him through the maelstrom.
+BDL_arctic_a0131_matched,encodec,2,Providence had delivered him through the mail stream.
+BDL_arctic_a0131_matched,encodec,1,by the banks of the Libyan through the mail script.
+BDL_arctic_a0131_matched,encodec,8,Providence had delivered him through the maelstrom.
+BDL_arctic_a0131_matched,encodec,32,Providence had delivered him through the maelstrom.
+BDL_arctic_a0131_matched,encodec,16,Providence had delivered him through the maelstrom.
+BDL_arctic_a0131_matched,speechtokenizer,8,Providence had delivered him through the maelstrom.
+BDL_arctic_a0131_matched,speechtokenizer,1,Providence had delivered him for the maelstrom.
+BDL_arctic_a0131_matched,speechtokenizer,2,Providence that delivered him through the maelstrom.
+BDL_arctic_a0131_matched,speechtokenizer,4,Providence had delivered him through the maelstrom.
+BDL_arctic_a0089_matched,speechtokenizer,8,The night glow was treacherous to shoot by.
+BDL_arctic_a0089_matched,encodec,16,The night glow was treacherous to shoot by.
+BDL_arctic_a0089_matched,encodec,32,the night glow was treacherous to shoot by.
+BDL_arctic_a0089_matched,speechtokenizer,2,The night glow was treacherous to shoot by.
+BDL_arctic_a0089_matched,speechtokenizer,4,the night glow was treacherous to shoot by.
+BDL_arctic_a0089_matched,encodec,8,the night glow was treacherous to shoot by.
+BDL_arctic_a0089_matched,encodec,4,The night glow was treacherous to shoot by.
+BDL_arctic_a0089_matched,encodec,2,the night glow was treacherous to shoot by.
+BDL_arctic_a0089_matched,encodec,1,The note growers treacherous to sheep-dime.
+BDL_arctic_a0089_matched,orig,0,the night glow was treacherous to shoot by.
+BDL_arctic_a0089_matched,speechtokenizer,1,the night glow was treacherous to shoot by.
+ASI_arctic_a0066,orig,0,He saw GN FALTER for a moment.
+ASI_arctic_a0066,encodec,32,He saw GN FALTER for a moment.
+ASI_arctic_a0066,speechtokenizer,8,He saw JN Fielder for a moment.
+ASI_arctic_a0066,speechtokenizer,4,He saw JN file it for a moment.
+ASI_arctic_a0066,speechtokenizer,2,He saw Jan Fyfe did for a moment.
+ASI_arctic_a0066,speechtokenizer,1,He saw JN5 did. For the moment.
+ASI_arctic_a0066,encodec,4,He saw JN filter for a moment.
+ASI_arctic_a0066,encodec,8,He saw GN Factor for a moment.
+ASI_arctic_a0066,encodec,2,is a gene filter for a moment.
+ASI_arctic_a0066,encodec,1,These are Jan Fenton for a moment.
+ASI_arctic_a0066,encodec,16,He saw GN Factor for a moment.
+ASI_arctic_a0115,encodec,1,He had no excuse for the fees which were allowed to him.
+ASI_arctic_a0115,encodec,2,He had no excuse for the feelings which were aroused in him.
+ASI_arctic_a0115,speechtokenizer,1,he had no excuse where the feelings which were aroused in him.
+ASI_arctic_a0115,speechtokenizer,4,He had no excuse for the feelings which were aroused in him.
+ASI_arctic_a0115,speechtokenizer,8,He had no excuse for the feelings which were aroused in him.
+ASI_arctic_a0115,speechtokenizer,2,He had no excuse for the feelings which were aroused in him.
+ASI_arctic_a0115,orig,0,He had no excuse for the feelings which were aroused in him.
+ASI_arctic_a0115,encodec,8,He had no excuse for the feelings which were aroused in him.
+ASI_arctic_a0115,encodec,4,He had no excuse for the feelings which were aroused in him.
+ASI_arctic_a0115,encodec,32,He had no excuse for the feelings which were aroused in him.
+ASI_arctic_a0115,encodec,16,He had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0014,encodec,4,"Now you're coming down to business, Phil,"" he exclaimed."
+BDL_arctic_a0014,encodec,8,"Now you're coming down to business, Phil,"" he exclaimed."
+BDL_arctic_a0014,encodec,32,"Now you're coming down to business, Phil,"" he exclaimed."
+BDL_arctic_a0014,encodec,16,"Now you're coming down to business, Phil,"" he exclaimed."
+BDL_arctic_a0014,orig,0,"Now you're coming down to business, Phil,"" he exclaimed."
+BDL_arctic_a0014,speechtokenizer,1,"Now you're coming down to business, Phil, he exclaimed."
+BDL_arctic_a0014,speechtokenizer,4,"Now you're coming down to business, Phil,"" he exclaimed."
+BDL_arctic_a0014,speechtokenizer,8,"Now you're coming down to business, Phil,"" he exclaimed."
+BDL_arctic_a0014,speechtokenizer,2,"Now you're coming down to business, Phil,"" he exclaimed."
+BDL_arctic_a0014,encodec,2,"Now you're coming down to business still, he explained."
+BDL_arctic_a0014,encodec,1,"Now you're coming down to business still, each night."
+BDL_arctic_a0014_matched,encodec,4,"Now you're coming down to business still,"" he exclaimed."
+BDL_arctic_a0014_matched,encodec,16,"Now you're coming down to business, Bill,"" he exclaimed."
+BDL_arctic_a0014_matched,encodec,32,"Now you're coming down to business, Phil,"" he exclaimed."
+BDL_arctic_a0014_matched,encodec,1,"Now you're coming down to business still, you explain."
+BDL_arctic_a0014_matched,encodec,2,"Now you're coming down to business still, he exclaimed."
+BDL_arctic_a0014_matched,speechtokenizer,1,"Now you're coming down to business, Bill,"" he exclaimed."
+BDL_arctic_a0014_matched,speechtokenizer,2,"Now you're coming down to business, Bill,"" he exclaimed."
+BDL_arctic_a0014_matched,orig,0,"Now you're coming down to business, Phil,"" he exclaimed."
+BDL_arctic_a0014_matched,speechtokenizer,4,"Now you're coming down to business, Bill,"" he exclaimed."
+BDL_arctic_a0014_matched,encodec,8,"Now you're coming down to business, Bill,"" he exclaimed."
+BDL_arctic_a0014_matched,speechtokenizer,8,"Now you're coming down to business, Bill,"" he exclaimed."
+BDL_arctic_a0094,encodec,32,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094_matched,orig,0,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094,speechtokenizer,2,He had barely entered this when he saw the glow of the fire.
+BDL_arctic_a0094,speechtokenizer,1,He had barely entered this when he saw the glow of the fire.
+BDL_arctic_a0094,speechtokenizer,8,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094,speechtokenizer,4,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094_matched,encodec,4,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094_matched,encodec,8,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094_matched,encodec,16,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094_matched,encodec,32,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094,orig,0,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094,encodec,2,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094_matched,encodec,1,"You'd have better they entered this. I mean, saw that the O of the fire."
+BDL_arctic_a0094_matched,encodec,2,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094_matched,speechtokenizer,1,He had barely entered this when he saw the glow of the fire.
+BDL_arctic_a0094_matched,speechtokenizer,2,He had barely entered this when he saw the glow of the fire.
+BDL_arctic_a0094_matched,speechtokenizer,4,He had barely entered this when he saw the glow of the fire.
+BDL_arctic_a0094,encodec,16,He had barely entered this when he saw the glow of the fire.
+BDL_arctic_a0094,encodec,1,you'd have better they entered this when you saw the glow in the fire.
+BDL_arctic_a0094_matched,speechtokenizer,8,He had barely entered this when he saw the glow of the fire.
+BDL_arctic_a0094,encodec,8,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0094,encodec,4,He had barely entered this when he saw the glow of a fire.
+BDL_arctic_a0115,encodec,1,he had no excuse for the feelings which were arising him.
+BDL_arctic_a0115,speechtokenizer,2,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115,encodec,4,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115,encodec,8,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115,orig,0,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115,encodec,32,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115,speechtokenizer,8,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115,speechtokenizer,4,He had no excuse to the feelings which were aroused in him.
+BDL_arctic_a0115,speechtokenizer,1,He had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115,encodec,2,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115,encodec,16,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115_matched,orig,0,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115_matched,encodec,4,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115_matched,encodec,8,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115_matched,encodec,16,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115_matched,encodec,32,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115_matched,speechtokenizer,8,he had no excuse to the feelings which were aroused in him.
+BDL_arctic_a0115_matched,speechtokenizer,4,he had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115_matched,speechtokenizer,2,He had no excuse for the failings which were aroused in him.
+BDL_arctic_a0115_matched,speechtokenizer,1,He had no excuse for the feelings which were aroused in him.
+BDL_arctic_a0115_matched,encodec,1,You get no excuse from the feelings which were aroused in you.
+BDL_arctic_a0115_matched,encodec,2,he had no excuse to the feelings which were aroused in him.
+ASI_arctic_a0094,speechtokenizer,1,He had barely endured this when he sawed the blow of a fire.
+ASI_arctic_a0094,speechtokenizer,2,He had buried him and buried him when he saw the blow of a fire.
+ASI_arctic_a0094,encodec,2,He had barely entered this when he saw the blow of a fire.
+ASI_arctic_a0094,encodec,1,You're very good. This is when he said the beautiful firefighter.
+ASI_arctic_a0094,speechtokenizer,4,He had barely entered this when he saw the blow of a fire.
+ASI_arctic_a0094,speechtokenizer,8,He had barely entered this when he saw the glow of a fire.
+ASI_arctic_a0094,encodec,8,He had barely entered this when he saw the glow of a fire.
+ASI_arctic_a0094,encodec,4,He had barely entered this when he saw the blow of a fire.
+ASI_arctic_a0094,encodec,32,He had barely entered this when he saw the glow of a fire.
+ASI_arctic_a0094,encodec,16,He had barely entered this when he saw the glow of a fire.
+ASI_arctic_a0094,orig,0,He had barely entered this when he saw the glow of a fire.
+ASI_arctic_a0014,encodec,2,Now you are coming down to business.
+ASI_arctic_a0014,speechtokenizer,8,"Now you are coming down to business. Phil, he exclaimed."
+ASI_arctic_a0014,encodec,8,"Now you are coming down to business. Phil, he exclaimed."
+ASI_arctic_a0014,encodec,1,Now you are coming down to business. Very key explained.
+ASI_arctic_a0014,speechtokenizer,1,"Now you are coming down the business, Phil, he exclaimed."
+ASI_arctic_a0014,speechtokenizer,4,"Now you are coming down to business. Phil, he exclaimed."
+ASI_arctic_a0014,speechtokenizer,2,"Now you are coming down to business, Phil. He exclaimed."
+ASI_arctic_a0014,orig,0,"Now you are coming down to business. Phil, he exclaimed."
+ASI_arctic_a0014,encodec,32,"Now you are coming down to business. Phil, he exclaimed."
+ASI_arctic_a0014,encodec,16,"Now you are coming down to business. Phil, he exclaimed."
+ASI_arctic_a0014,encodec,4,"Now you are coming down to business. Phil, he exclaimed."
+BDL_arctic_a0097,encodec,1,anything of interest of comfort me mum these words in a bow
+BDL_arctic_a0097,encodec,4,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097,encodec,2,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097,encodec,16,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097_matched,speechtokenizer,4,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097,orig,0,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097_matched,orig,0,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097_matched,speechtokenizer,2,that you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097_matched,speechtokenizer,1,Then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097,encodec,32,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097_matched,encodec,32,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097_matched,encodec,16,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097,encodec,8,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097,speechtokenizer,2,then you can arrange yourself comfortably among these roads in the bow.
+BDL_arctic_a0097,speechtokenizer,1,Then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097_matched,speechtokenizer,8,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097,speechtokenizer,4,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097,speechtokenizer,8,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097_matched,encodec,1,"then you can arrange yourself comfortably, mum, be robsing about."
+BDL_arctic_a0097_matched,encodec,2,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097_matched,encodec,8,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0097_matched,encodec,4,then you can arrange yourself comfortably among these robes in the bow.
+BDL_arctic_a0055_matched,encodec,1,The lipstick on the side is ear-strained to catch the saggest sound.
+BDL_arctic_a0055_matched,encodec,2,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055_matched,orig,0,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055_matched,speechtokenizer,1,Phillips did undecided his ear strain to catch the slightest sound.
+BDL_arctic_a0055_matched,speechtokenizer,2,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055_matched,speechtokenizer,4,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055,encodec,32,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055,encodec,16,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055_matched,speechtokenizer,8,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055,orig,0,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055,encodec,4,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055,encodec,8,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055,speechtokenizer,1,"Philip stood undecided, his ear strained to catch the slightest sound."
+BDL_arctic_a0055,speechtokenizer,2,Philip stood undecided his ear strained to catch the slightest sound.
+BDL_arctic_a0055,speechtokenizer,4,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055,speechtokenizer,8,"Phillips stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055_matched,encodec,8,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055_matched,encodec,4,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055,encodec,2,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055,encodec,1,The woodstrip undersigned his ear sprain to catch the saggest sound.
+BDL_arctic_a0055_matched,encodec,32,"Philip stood undecided, his ears strained to catch the slightest sound."
+BDL_arctic_a0055_matched,encodec,16,"Philip stood undecided, his ears strained to catch the slightest sound."
+ASI_arctic_a0055,orig,0,"Philip stood undecided, his ears trained to catch the slightest sound."
+ASI_arctic_a0055,speechtokenizer,8,"Philip stood undecided, his ears trained to catch the slightest sound."
+ASI_arctic_a0055,encodec,8,"Philip stood undecided, his ears trained to catch the slightest sound."
+ASI_arctic_a0055,encodec,4,"Philip stood undecided, his ears trained to catch the slightest sound."
+ASI_arctic_a0055,encodec,2,"Philip stood undecided, his ears trained to cast the slightest sound."
+ASI_arctic_a0055,speechtokenizer,2,"Philip stood undecided, his ear strained to cast a slightest sound."
+ASI_arctic_a0055,speechtokenizer,4,"Philip stood undecided, his ears trained to catch the slightest sound."
+ASI_arctic_a0055,speechtokenizer,1,"The man for lips stored undecided, his ear streamed to cast a slightest sound."
+ASI_arctic_a0055,encodec,32,"Philip stood undecided, his ears trained to catch the slightest sound."
+ASI_arctic_a0055,encodec,1,I am still undecided. Is the Earth free because it's like a song?
+ASI_arctic_a0055,encodec,16,"Philip stood undecided, his ears trained to catch the slightest sound."
+ASI_arctic_a0097,speechtokenizer,2,Then you can arrange yourself comfortably among these ropes in the bowl.
+ASI_arctic_a0097,orig,0,then you can arrange yourself comfortably among these ropes in the bow.
+ASI_arctic_a0097,speechtokenizer,1,Then you can arrange yourself comfortably among these robes in the bowl.
+ASI_arctic_a0097,speechtokenizer,8,Then you can arrange yourself comfortably among these ropes in the boat.
+ASI_arctic_a0097,speechtokenizer,4,Then you can arrange yourself comfortably among these ropes in the bow.
+ASI_arctic_a0097,encodec,4,then you can arrange yourself comfortably among these ropes in the bowl.
+ASI_arctic_a0097,encodec,8,Then you can arrange yourself comfortably among these ropes in the bow.
+ASI_arctic_a0097,encodec,2,then you can encourage yourself comfortably among these ropes in the bowl.
+ASI_arctic_a0097,encodec,1,"then we can encourage ourselves, comfortably, among these groups in the world."
+ASI_arctic_a0097,encodec,16,Then you can arrange yourself comfortably among these ropes in the bow.
+ASI_arctic_a0097,encodec,32,then you can arrange yourself comfortably among these ropes in the bow.
