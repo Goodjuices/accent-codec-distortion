@@ -192,7 +192,7 @@ def main():
         sp = {}
         for spk, gs in g.groupby("speaker"):
             o = orig[orig["utt_id"].isin(gs["utt_id"])]
-            sp[spk] = round((gs["n_err_clip"].sum() / gs["n_ref"].sum() - o["n_err_clip"].sum() / o["n_ref"].sum()) * 100, 1)
+            sp[spk] = round(float((gs["n_err_clip"].sum() / gs["n_ref"].sum() - o["n_err_clip"].sum() / o["n_ref"].sum()) * 100), 1)
         print(f"  {cond:9s} k={k}: {sp}")
 
     # --- 4. 图 ---

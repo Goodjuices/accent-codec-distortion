@@ -113,12 +113,12 @@ def train_one(st, data, train_set, k, args, device):
         if step % args.eval_every == 0 or step == args.steps:
             model.eval()
             ev = evaluate(model, f_va, r_var, device)
-            log.append({"train_set": train_set, "k": k, "step": step, "train_nmse": float(loss), **ev})
+            log.append({"train_set": train_set, "k": k, "step": step, "train_nmse": loss.item(), **ev})
             flag = ""
             if ev["nmse"] < best:
                 best, flag = ev["nmse"], " *"
                 best_state = {kk: v.detach().clone() for kk, v in model.state_dict().items()}
-            print(f"    step {step:5d}  train_nmse {float(loss):.4f}  val_nmse {ev['nmse']:.4f}  "
+            print(f"    step {step:5d}  train_nmse {loss.item():.4f}  val_nmse {ev['nmse']:.4f}  "
                   f"特征相对误差 {ev['rel_err_before']:.4f} -> {ev['rel_err_after']:.4f}{flag}")
 
     if best_state is not None:

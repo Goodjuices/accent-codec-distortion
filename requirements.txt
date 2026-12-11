@@ -1,14 +1,24 @@
-# PyTorch 不写在这里:需要按 CUDA 版本单独安装(见 README 的环境一节)
+# Tested on Windows 11, RTX 3060 Laptop (6 GB), Python 3.10, conda.
+#
+# PyTorch is installed separately, matching your CUDA driver, e.g.
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu128
+# Tested with torch 2.11.0+cu128.
+
 numpy
 pandas
 scipy
-statsmodels
 matplotlib
 soundfile
 librosa
 pyloudnorm
 pyarrow
 huggingface_hub
-datasets
-transformers
-jiwer
+transformers==5.20.2
+speechtokenizer==1.0.1
+
+# speechtokenizer imports its training module on import but does not declare these:
+beartype
+tensorboard
+accelerate
+einops
+tqdm

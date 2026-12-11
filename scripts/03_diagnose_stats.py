@@ -18,9 +18,10 @@
     -> 对句子做 bootstrap 得到比值的 95% 置信区间
 用 log 是因为 Lq 是比例型指标, 关心的是"高出百分之几"而不是绝对差。
 
-说话人才是"口音"的真正样本单位(每组只有 4 人), 所以对核心对比再做两种检验:
+说话人才是"口音"的真正样本单位(每组只有 4 人), 所以对核心对比再做说话人层面的检验:
     speaker_perm    8 位说话人(4 L2 + 4 母语加噪)标签全排列, C(8,4)=70 种分法, 精确双侧 p 值(最小只能到 2/70≈0.029)
-    mixed_model     log(Lq) ~ is_L2 + (1|speaker) + (1|sentence), statsmodels MixedLM(装了才跑)
+    (早期版本还拟合了混合模型 log(Lq) ~ is_L2 + (1|speaker) + (1|sentence)。只有 8 位说话人时它每次都
+     报收敛警告, 且对 EnCodec 给出与置换检验矛盾的 p 值, 结果不可信, 已删除。)
 
 输出:
     results/stats_contrasts.csv     每个 tokenizer x 指标 x 对比 一行
@@ -29,7 +30,6 @@
     results/figures/snr_dose_response.png  Lq 随 SNR 变化, 叠加 L2 的点
 
 用法:
-    pip install statsmodels
     python scripts/03_diagnose_stats.py
 """
 import argparse
@@ -127,23 +127,6 @@ def speaker_permutation(df, metric):
     return {"speaker_ratio": float(np.exp(obs)), "speaker_perm_p": p, "n_perms": len(perms),
             "speaker_means": {**{f"L2:{k}": round(float(np.exp(v)), 5) for k, v in l2.items()},
                               **{f"NM:{k}": round(float(np.exp(v)), 5) for k, v in nat.items()}}}
-
-
-def mixed_model(df, metric):
-    try:
-        import statsmodels.formula.api as smf
-    except ImportError:
-        return {"mm_ratio": np.nan, "mm_p": np.nan, "mm_note": "statsmodels 未安装"}
-    sub = df[cell_mask(df, "l2") | cell_mask(df, "native_matched")].copy()
-    sub["y"] = np.log(sub[metric])
-    sub["is_l2"] = (sub["group"] == "nonnative").astype(int)
-    try:
-        md = smf.mixedlm("y ~ is_l2", sub, groups="speaker",
-                         vc_formula={"sentence": "0 + C(sentence_id)"})
-        fit = md.fit(reml=True)
-        return {"mm_ratio": float(np.exp(fit.params["is_l2"])), "mm_p": float(fit.pvalues["is_l2"]), "mm_note": ""}
-    except Exception as ex:
-        return {"mm_ratio": np.nan, "mm_p": np.nan, "mm_note": f"拟合失败: {ex}"}
 
 
 # ---------------------------------------------------------------- 作图
@@ -251,24 +234,19 @@ def main():
         sub = df[df["tokenizer"] == tok]
         for metric in ["rel_full", "rel_k1"]:
             sp = speaker_permutation(sub, metric)
-            mm = mixed_model(sub, metric)
             extra.append({"tokenizer": tok, "metric": metric, "contrast": "accent_matched",
-                          **{k: v for k, v in sp.items() if k != "speaker_means"}, **mm})
+                          **{k: v for k, v in sp.items() if k != "speaker_means"}})
             print(f"[说话人均值] {tok} {metric}: {sp['speaker_means']}")
     res = res.merge(pd.DataFrame(extra), on=["tokenizer", "metric", "contrast"], how="left")
     out_csv = os.path.join(args.out_dir, "stats_contrasts.csv")
     res.to_csv(out_csv, index=False, encoding="utf-8")
 
     show = ["tokenizer", "metric", "contrast", "pct_higher", "ci_low_pct", "ci_high_pct",
-            "wilcoxon_p", "d_z", "frac_sentences_higher", "speaker_perm_p", "mm_ratio", "mm_p"]
+            "wilcoxon_p", "d_z", "frac_sentences_higher", "speaker_perm_p"]
     print("\n[对比结果]  pct_higher = A 比 B 的 Lq 高出的百分比(按句子配对), 括号外是点估计")
     for metric in ["rel_full", "rel_k1"]:
         print(f"\n--- 指标 {metric} ---")
         print(res[res["metric"] == metric][show].round(4).to_string(index=False))
-    notes = res["mm_note"].dropna().unique() if "mm_note" in res else []
-    for n in notes:
-        if n:
-            print(f"[混合模型] {n}")
 
     # 3. 按层:每个 k 的三条主对比
     lrows = []
